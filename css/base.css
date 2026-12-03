@@ -41,28 +41,27 @@
   color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1c1310;
-    --bg-dot: #261a15;
-    --surface: #2a1e18;
-    --surface-2: #33251d;
-    --ink: #f8ebdc;
-    --ink-soft: #c9ae98;
-    --line: #47352a;
-    --red: #e0384f;
-    --red-deep: #b51f37;
-    --gold-soft: #5a4320;
-    --best: #4cc59f;
-    --best-bg: #17352b;
-    --ok: #f0b44c;
-    --ok-bg: #3b2c12;
-    --wrong: #f07b72;
-    --wrong-bg: #3d1c1a;
-    --shadow: 0 1px 0 rgb(0 0 0 / .3), 0 8px 24px rgb(0 0 0 / .35);
-    --shadow-lift: 0 2px 0 rgb(0 0 0 / .3), 0 14px 32px rgb(0 0 0 / .45);
-    color-scheme: dark;
-  }
+/* Dark palette: html.dark is set before first paint by the inline script in index.html. */
+html.dark {
+  --bg: #1c1310;
+  --bg-dot: #261a15;
+  --surface: #2a1e18;
+  --surface-2: #33251d;
+  --ink: #f8ebdc;
+  --ink-soft: #c9ae98;
+  --line: #47352a;
+  --red: #e0384f;
+  --red-deep: #b51f37;
+  --gold-soft: #5a4320;
+  --best: #4cc59f;
+  --best-bg: #17352b;
+  --ok: #f0b44c;
+  --ok-bg: #3b2c12;
+  --wrong: #f07b72;
+  --wrong-bg: #3d1c1a;
+  --shadow: 0 1px 0 rgb(0 0 0 / .3), 0 8px 24px rgb(0 0 0 / .35);
+  --shadow-lift: 0 2px 0 rgb(0 0 0 / .3), 0 14px 32px rgb(0 0 0 / .45);
+  color-scheme: dark;
 }
 
 /* ---------- Reset ---------- */
@@ -162,6 +161,13 @@ h1, h2, h3, p { margin: 0; }
   .gh-label { display: none; }
   .gh-stars { padding: 3px; border-color: transparent; }
   .gh-stars:has(.gh-count[hidden]) { display: none; }
+}
+@media (max-width: 420px) {
+  .topbar-stats { gap: 4px; }
+  .topbar .icon-btn { width: 32px; height: 32px; font-size: 16px; }
+  .chip { padding: 3px 8px; }
+  .brand-mark { font-size: 20px; }
+  .brand { gap: 6px; }
 }
 @media (max-width: 380px) {
   .brand-tag { display: none; }
