@@ -14,6 +14,7 @@ import { initMenu } from './ui/menu.js';
 import { initCheckout, renderCheckout } from './ui/checkout.js';
 import { initSettings, applySettings } from './ui/settings.js';
 import { initTapToSpeak } from './ui/voice.js';
+import { initGithubStars } from './ui/github-stars.js';
 
 const nav = {
   toHub() {
@@ -77,6 +78,7 @@ async function boot() {
 
   wireGlobalUI();
   initTapToSpeak();
+  initGithubStars();
   initSettings();
   initMenu();
 

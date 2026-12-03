@@ -139,6 +139,30 @@ h1, h2, h3, p { margin: 0; }
 }
 .icon-btn:hover { background: rgb(255 255 255 / .24); }
 
+/* GitHub star pill: outlined "GitHub" + inner pill with gold star and count. */
+.gh-stars {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 3px 3px 3px 10px; border-radius: 999px;
+  border: 1px solid rgb(255 255 255 / .45);
+  color: inherit; text-decoration: none;
+  font-size: 13px; font-weight: 700; white-space: nowrap;
+}
+.gh-stars:has(.gh-count[hidden]) { padding-right: 10px; }
+.gh-stars:hover { background: rgb(255 255 255 / .14); }
+.gh-stars:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.gh-count {
+  display: inline-flex; align-items: center; gap: 3px;
+  padding: 1px 8px; border-radius: 999px;
+  background: rgb(255 255 255 / .16); font-weight: 800;
+}
+.gh-count[hidden] { display: none; }
+.gh-star { width: .9em; height: .9em; fill: var(--gold); }
+
+@media (max-width: 520px) {
+  .gh-label { display: none; }
+  .gh-stars { padding: 3px; border-color: transparent; }
+  .gh-stars:has(.gh-count[hidden]) { display: none; }
+}
 @media (max-width: 380px) {
   .brand-tag { display: none; }
 }
